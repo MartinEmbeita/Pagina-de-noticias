@@ -1,0 +1,47 @@
+# Mi Resumen de Noticias
+
+App web que usa Claude AI para traer y resumir las noticias más importantes de los temas que elijas.
+
+---
+
+## Cómo publicarla en Vercel (paso a paso)
+
+### Paso 1 — Crear una cuenta gratis en GitHub
+Si no tenés cuenta: https://github.com/signup
+
+### Paso 2 — Subir el proyecto a GitHub
+1. Andá a https://github.com/new
+2. Poné un nombre (ej: `mis-noticias`)
+3. Dejá el resto por defecto y hacé clic en **Create repository**
+4. Seguí las instrucciones que aparecen para subir los archivos de esta carpeta
+
+### Paso 3 — Obtener tu API key de Anthropic
+1. Andá a https://console.anthropic.com
+2. Creá una cuenta (es gratis, incluye crédito inicial)
+3. En el menú, andá a **API Keys** → **Create Key**
+4. Copiá la key (empieza con `sk-ant-...`)
+
+### Paso 4 — Publicar en Vercel
+1. Andá a https://vercel.com y creá una cuenta gratis (podés entrar con GitHub)
+2. Hacé clic en **Add New Project**
+3. Importá el repositorio que creaste en el Paso 2
+4. Antes de hacer Deploy, abrí **Environment Variables** y agregá:
+   - Nombre: `REACT_APP_ANTHROPIC_API_KEY`
+   - Valor: tu API key del Paso 3
+5. Hacé clic en **Deploy**
+
+¡Listo! En 2 minutos vas a tener tu URL propia (ej: `mis-noticias.vercel.app`)
+
+---
+
+## Para correrla localmente (opcional)
+
+```bash
+npm install
+npm start
+```
+
+Necesitás crear un archivo `.env` con:
+```
+REACT_APP_ANTHROPIC_API_KEY=tu_api_key_aqui
+```
